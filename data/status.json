@@ -1,31 +1,31 @@
 {
   "jobs": {
     "prices": {
-      "last_run": "2026-12-22T19:07:27Z",
+      "last_run": "2026-12-23T00:19:54Z",
       "ok": true,
-      "duration_s": 0.8,
+      "duration_s": 2.86,
       "error": null,
       "interval_s": 3600,
-      "last_ok": "2026-12-22T19:07:27Z",
-      "next_due": "2026-12-22T20:07:27Z"
+      "last_ok": "2026-12-23T00:19:54Z",
+      "next_due": "2026-12-23T01:19:54Z"
     },
     "candles": {
-      "last_run": "2026-12-22T19:07:29Z",
+      "last_run": "2026-12-23T00:19:56Z",
       "ok": true,
-      "duration_s": 1.79,
+      "duration_s": 2.11,
       "error": null,
       "interval_s": 3600,
-      "last_ok": "2026-12-22T19:07:29Z",
-      "next_due": "2026-12-22T20:07:29Z"
+      "last_ok": "2026-12-23T00:19:56Z",
+      "next_due": "2026-12-23T01:19:56Z"
     },
     "feargreed": {
-      "last_run": "2026-12-22T19:07:29Z",
+      "last_run": "2026-12-23T00:19:57Z",
       "ok": true,
-      "duration_s": 0.46,
+      "duration_s": 0.52,
       "error": null,
       "interval_s": 10800,
-      "last_ok": "2026-12-22T19:07:29Z",
-      "next_due": "2026-12-22T22:07:29Z"
+      "last_ok": "2026-12-23T00:19:57Z",
+      "next_due": "2026-12-23T03:19:57Z"
     },
     "history": {
       "last_run": "2026-12-22T19:07:38Z",
@@ -61,36 +61,36 @@
       "label": "CoinGecko",
       "error": null,
       "note": null,
-      "checked_at": "2026-12-22T19:07:26Z",
+      "checked_at": "2026-12-23T00:19:53Z",
       "job": "prices",
-      "last_ok": "2026-12-22T19:07:26Z"
+      "last_ok": "2026-12-23T00:19:53Z"
     },
     "binance": {
       "ok": true,
       "label": "Binance",
       "error": null,
       "note": null,
-      "checked_at": "2026-12-22T19:07:38Z",
-      "job": "history",
-      "last_ok": "2026-12-22T19:07:38Z"
+      "checked_at": "2026-12-23T00:19:56Z",
+      "job": "candles",
+      "last_ok": "2026-12-23T00:19:56Z"
     },
     "alternative": {
       "ok": true,
       "label": "Alternative.me",
       "error": null,
       "note": null,
-      "checked_at": "2026-12-22T19:07:29Z",
+      "checked_at": "2026-12-23T00:19:57Z",
       "job": "feargreed",
-      "last_ok": "2026-12-22T19:07:29Z"
+      "last_ok": "2026-12-23T00:19:57Z"
     },
     "cmc_fng": {
       "ok": true,
       "label": "CoinMarketCap · Miedo y Codicia",
       "error": null,
       "note": null,
-      "checked_at": "2026-12-22T19:07:29Z",
+      "checked_at": "2026-12-23T00:19:57Z",
       "job": "feargreed",
-      "last_ok": "2026-12-22T19:07:29Z"
+      "last_ok": "2026-12-23T00:19:57Z"
     },
     "coingecko_history": {
       "ok": true,
@@ -280,5 +280,5 @@
       "job": "official"
     }
   },
-  "generated_at": "2026-12-22T19:08:31Z"
+  "generated_at": "2026-12-23T00:19:57Z"
 }
