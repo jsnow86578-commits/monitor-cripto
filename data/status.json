@@ -1,31 +1,31 @@
 {
   "jobs": {
     "prices": {
-      "last_run": "2026-12-30T19:23:13Z",
+      "last_run": "2026-12-31T00:58:29Z",
       "ok": true,
-      "duration_s": 0.73,
+      "duration_s": 0.85,
       "error": null,
       "interval_s": 3600,
-      "last_ok": "2026-12-30T19:23:13Z",
-      "next_due": "2026-12-30T20:23:13Z"
+      "last_ok": "2026-12-31T00:58:29Z",
+      "next_due": "2026-12-31T01:58:29Z"
     },
     "candles": {
-      "last_run": "2026-12-30T19:23:15Z",
+      "last_run": "2026-12-31T00:58:31Z",
       "ok": true,
-      "duration_s": 1.53,
+      "duration_s": 2.12,
       "error": null,
       "interval_s": 3600,
-      "last_ok": "2026-12-30T19:23:15Z",
-      "next_due": "2026-12-30T20:23:15Z"
+      "last_ok": "2026-12-31T00:58:31Z",
+      "next_due": "2026-12-31T01:58:31Z"
     },
     "feargreed": {
-      "last_run": "2026-12-30T19:23:15Z",
+      "last_run": "2026-12-31T00:58:31Z",
       "ok": true,
-      "duration_s": 0.4,
+      "duration_s": 0.38,
       "error": null,
       "interval_s": 10800,
-      "last_ok": "2026-12-30T19:23:15Z",
-      "next_due": "2026-12-30T22:23:15Z"
+      "last_ok": "2026-12-31T00:58:31Z",
+      "next_due": "2026-12-31T03:58:31Z"
     },
     "history": {
       "last_run": "2026-12-30T19:23:24Z",
@@ -46,13 +46,13 @@
       "next_due": "2026-12-31T01:24:11Z"
     },
     "official": {
-      "last_run": "2026-12-30T11:45:12Z",
+      "last_run": "2026-12-31T00:58:33Z",
       "ok": true,
-      "duration_s": 1.8,
+      "duration_s": 1.86,
       "error": null,
       "interval_s": 43200,
-      "last_ok": "2026-12-30T11:45:12Z",
-      "next_due": "2026-12-30T23:45:12Z"
+      "last_ok": "2026-12-31T00:58:33Z",
+      "next_due": "2026-12-31T12:58:33Z"
     }
   },
   "sources": {
@@ -61,36 +61,36 @@
       "label": "CoinGecko",
       "error": null,
       "note": null,
-      "checked_at": "2026-12-30T19:23:13Z",
+      "checked_at": "2026-12-31T00:58:28Z",
       "job": "prices",
-      "last_ok": "2026-12-30T19:23:13Z"
+      "last_ok": "2026-12-31T00:58:28Z"
     },
     "binance": {
       "ok": true,
       "label": "Binance",
       "error": null,
       "note": null,
-      "checked_at": "2026-12-30T19:23:24Z",
-      "job": "history",
-      "last_ok": "2026-12-30T19:23:24Z"
+      "checked_at": "2026-12-31T00:58:31Z",
+      "job": "candles",
+      "last_ok": "2026-12-31T00:58:31Z"
     },
     "alternative": {
       "ok": true,
       "label": "Alternative.me",
       "error": null,
       "note": null,
-      "checked_at": "2026-12-30T19:23:15Z",
+      "checked_at": "2026-12-31T00:58:31Z",
       "job": "feargreed",
-      "last_ok": "2026-12-30T19:23:15Z"
+      "last_ok": "2026-12-31T00:58:31Z"
     },
     "cmc_fng": {
       "ok": true,
       "label": "CoinMarketCap · Miedo y Codicia",
       "error": null,
       "note": null,
-      "checked_at": "2026-12-30T19:23:15Z",
+      "checked_at": "2026-12-31T00:58:31Z",
       "job": "feargreed",
-      "last_ok": "2026-12-30T19:23:15Z"
+      "last_ok": "2026-12-31T00:58:31Z"
     },
     "coingecko_history": {
       "ok": true,
@@ -213,72 +213,72 @@
       "label": "Ripple Insights",
       "error": null,
       "note": "9 artículos",
-      "checked_at": "2026-12-30T11:45:11Z",
+      "checked_at": "2026-12-31T00:58:31Z",
       "job": "official",
-      "last_ok": "2026-12-30T11:45:11Z"
+      "last_ok": "2026-12-31T00:58:31Z"
     },
     "xrpl_blog": {
       "ok": true,
       "label": "XRPL.org Blog",
       "error": null,
       "note": "15 artículos",
-      "checked_at": "2026-12-30T11:45:12Z",
+      "checked_at": "2026-12-31T00:58:32Z",
       "job": "official",
-      "last_ok": "2026-12-30T11:45:12Z"
+      "last_ok": "2026-12-31T00:58:32Z"
     },
     "cardano_news": {
       "ok": true,
       "label": "Cardano.org",
       "error": null,
       "note": "15 artículos",
-      "checked_at": "2026-12-30T11:45:12Z",
+      "checked_at": "2026-12-31T00:58:32Z",
       "job": "official",
-      "last_ok": "2026-12-30T11:45:12Z"
+      "last_ok": "2026-12-31T00:58:32Z"
     },
     "algorand_news": {
       "ok": true,
       "label": "Algorand Foundation",
       "error": null,
       "note": "10 artículos",
-      "checked_at": "2026-12-30T11:45:12Z",
+      "checked_at": "2026-12-31T00:58:33Z",
       "job": "official",
-      "last_ok": "2026-12-30T11:45:12Z"
+      "last_ok": "2026-12-31T00:58:33Z"
     },
     "algorand_blog": {
       "ok": true,
       "label": "Algorand Blog",
       "error": null,
       "note": "10 artículos",
-      "checked_at": "2026-12-30T11:45:12Z",
+      "checked_at": "2026-12-31T00:58:33Z",
       "job": "official",
-      "last_ok": "2026-12-30T11:45:12Z"
+      "last_ok": "2026-12-31T00:58:33Z"
     },
     "ripple_xrp": {
       "ok": true,
       "label": "ripple.com/xrp",
       "error": null,
       "note": null,
-      "checked_at": "2026-12-30T11:45:12Z",
+      "checked_at": "2026-12-31T00:58:33Z",
       "job": "official",
-      "last_ok": "2026-12-30T11:45:12Z"
+      "last_ok": "2026-12-31T00:58:33Z"
     },
     "cardano_home": {
       "ok": true,
       "label": "cardano.org · métricas",
       "error": null,
       "note": null,
-      "checked_at": "2026-12-30T11:45:12Z",
+      "checked_at": "2026-12-31T00:58:33Z",
       "job": "official",
-      "last_ok": "2026-12-30T11:45:12Z"
+      "last_ok": "2026-12-31T00:58:33Z"
     },
     "cardanofoundation": {
       "ok": null,
       "label": "Cardano Foundation",
       "error": null,
       "note": "solo enlace: el sitio bloquea lectores automáticos (Vercel Security Checkpoint); las novedades oficiales se toman de cardano.org",
-      "checked_at": "2026-12-30T11:45:12Z",
+      "checked_at": "2026-12-31T00:58:33Z",
       "job": "official"
     }
   },
-  "generated_at": "2026-12-30T19:24:11Z"
+  "generated_at": "2026-12-31T00:58:33Z"
 }
